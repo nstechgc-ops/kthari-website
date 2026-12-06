@@ -127,6 +127,29 @@ content:
       - { name: seoTitle, label: "Google title (SEO)", type: string }
       - { name: seoDescription, label: "Google description (SEO)", type: text }
 
+  - name: videos
+    label: Videos page
+    type: file
+    path: src/_data/videos.json
+    fields:
+      - { name: eyebrow, label: "Small line above the title", type: string }
+      - { name: heading, label: "Heading", type: string }
+      - { name: intro, label: "Intro text", type: text }
+      - name: videos
+        label: "Videos (the first one is also shown on the Home page)"
+        type: object
+        list: true
+        fields:
+          - { name: title, label: "Title", type: string }
+          - { name: eyebrow, label: "Small line above the title", type: string }
+          - { name: youtube, label: "YouTube link (optional — used instead of the video file)", type: string }
+          - { name: video, label: "Video file link (.mp4)", type: string }
+          - { name: poster, label: "Cover picture", type: image }
+          - { name: description, label: "Description", type: text }
+      - { name: ctaText, label: "Closing line", type: text }
+      - { name: seoTitle, label: "Google title (SEO)", type: string }
+      - { name: seoDescription, label: "Google description (SEO)", type: text }
+
   - name: characters
     label: Characters
     type: file

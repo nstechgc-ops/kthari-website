@@ -1,0 +1,42 @@
+---js
+{
+  layout: "base.njk",
+  permalink: "/videos.html",
+  nav: "videos",
+  eleventyComputed: {
+    seoTitle: (d) => d.videos.seoTitle,
+    seoDescription: (d) => d.videos.seoDescription,
+    shareImage: (d) => (d.videos.videos[0] && d.videos.videos[0].poster) || d.site.shareImage
+  }
+}
+---
+<main>
+  <section class="center" style="padding-bottom:0">
+    <div class="wrap">
+      <p class="eyebrow">{{ videos.eyebrow }}</p>
+      <h1 style="font-size:clamp(2rem,5vw,3.2rem)">{{ videos.heading }}</h1>
+      <p class="lead">{{ videos.intro }}</p>
+      <div class="orn" aria-hidden="true">&#9670;&#9671;&#9670;</div>
+    </div>
+  </section>
+  {% for v in videos.videos %}
+  {% set yt = v.youtube | youtubeId %}
+  <section class="center vblock">
+    <div class="wrap">
+      {% if v.eyebrow %}<p class="eyebrow">{{ v.eyebrow }}</p>{% endif %}
+      <h2>{{ v.title }}</h2>
+      {% if yt %}
+      <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/{{ yt }}" title="{{ v.title }}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+      {% elif v.video %}
+      <div class="video"><video controls playsinline preload="none"{% if v.poster %} poster="{{ v.poster | u }}"{% endif %}><source src="{{ v.video }}" type="video/mp4">Your browser can't play this video. <a href="{{ v.video }}">Download it here</a>.</video></div>
+      {% endif %}
+      {% if v.description %}<p class="lead" style="margin-top:1.5rem">{{ v.description }}</p>{% endif %}
+      {% if loop.first %}<div class="btnrow" style="justify-content:center;margin-top:1.5rem">
+        <a class="btn" href="{{ site.buyUrl }}" target="_blank" rel="noopener">Read Book I</a>
+        <a class="btn ghost" href="/book">Enter the World</a>
+      </div>{% endif %}
+    </div>
+  </section>
+  {% endfor %}
+  {% if videos.ctaText %}<section class="center" style="padding-top:0"><div class="wrap"><div class="orn" aria-hidden="true">&#9670;</div><p class="lead">{{ videos.ctaText }}</p></div></section>{% endif %}
+</main>

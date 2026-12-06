@@ -205,7 +205,9 @@ img.pic.square{max-width:300px;aspect-ratio:1/1;object-fit:cover}
 .kcard .kimg{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:2px;margin-bottom:14px}
 .video{position:relative;aspect-ratio:16/9;max-width:900px;margin:2rem auto 0;
   border:1px solid var(--line);box-shadow:var(--shadow);background:#000}
-.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video iframe,.video video{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video video{object-fit:contain;background:#000}
+.vblock+.vblock{border-top:1px solid var(--line)}
 .gallery{columns:3 260px;column-gap:16px}
 .gallery figure{break-inside:avoid;margin:0 0 16px;background:var(--card);
   border:1px solid var(--line-2);border-radius:3px;overflow:hidden}
