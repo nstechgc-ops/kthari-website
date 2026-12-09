@@ -4,6 +4,14 @@
   "intro": "Trailers and stories from the world of K'Thari.",
   "videos": [
     {
+      "title": "LITTLE LEOPARD — A Night Silk Story",
+      "eyebrow": "The Seven Kingdoms of K'Thari · Book I",
+      "video": "/files/videos/little-leopard.mp4",
+      "youtube": "",
+      "poster": "/images/littleleopard-poster.jpg",
+      "description": "She was ten the first time she followed the Lion prince into the tall grass, and she watched him stand between her and death. Then her queen took her home and spent nine years teaching her to disappear. Twelve years later, they sent her back. A Night Silk love story from Book I."
+    },
+    {
       "title": "SUN VEIL — Official Trailer",
       "eyebrow": "The Seven Kingdoms of K'Thari · Book I",
       "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DqqbdLhwDg3YzSie1KXw9E9SKS/52c29a13-8ed1-4243-96ab-77a2da68c234.mp4",
@@ -14,5 +22,5 @@
   ],
   "ctaText": "Her story begins in Book I.",
   "seoTitle": "Videos & Trailers — The Seven Kingdoms of K'Thari",
-  "seoDescription": "Watch the official SUN VEIL trailer and more videos from The Seven Kingdoms of K'Thari, the African epic fantasy saga by Njintieuh Sieni."
+  "seoDescription": "Watch LITTLE LEOPARD, the SUN VEIL official trailer and more videos from The Seven Kingdoms of K'Thari, the African epic fantasy saga by Njintieuh Sieni."
 }

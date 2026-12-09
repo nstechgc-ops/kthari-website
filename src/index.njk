@@ -59,7 +59,7 @@
   {% set fv = videos.videos[0] %}
   <section class="center">
     <div class="wrap">
-      <p class="eyebrow">Official Trailer</p>
+      <p class="eyebrow">Now Showing</p>
       <h2>{{ fv.title }}</h2>
       <div class="video"><video controls playsinline preload="none"{% if fv.poster %} poster="{{ fv.poster | u }}"{% endif %}><source src="{{ fv.video }}" type="video/mp4"></video></div>
       <p style="margin-top:1.25rem"><a href="/videos">More videos ›</a></p>
