@@ -73,7 +73,7 @@ section{padding-block:clamp(40px,6vw,72px)}
   letter-spacing:.16em;color:var(--parch);text-transform:uppercase;white-space:nowrap}
 .brand b{color:var(--gold)}
 .nav .brand{display:inline-flex;align-items:center;gap:.55rem}
-.brandicon{width:34px;height:auto;filter:drop-shadow(0 0 6px rgba(201,162,39,.35))}
+.brandicon{width:40px;height:40px;filter:drop-shadow(0 1px 4px rgba(0,0,0,.6))}
 .navlinks{display:flex;gap:22px;align-items:center;font-family:var(--f-ui);
   font-size:.82rem;letter-spacing:.06em;text-transform:uppercase}
 .navlinks a{color:var(--muted)}
