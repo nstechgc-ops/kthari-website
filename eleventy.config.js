@@ -93,10 +93,16 @@ export default function (eleventyConfig) {
       const r = await webpSet(src);
       return r ? `poster="${r.set[r.set.length - 1].url}"` : m;
     });
+    const preloads = [];
     content = await replaceAsync(content, /url\('(\/images\/.+?)'\)/g, async (m, src) => {
       const r = await webpSet(src);
-      return r ? `url('${r.set[r.set.length - 1].url}')` : m;
+      if (!r) return m;
+      const pick = (r.set.find((x) => x.w >= 1080) || r.set[r.set.length - 1]).url;
+      preloads.push(pick);
+      return `url('${pick}')`;
     });
+    // the first background picture is usually the hero: ask for it early
+    if (preloads.length) content = content.replace("</head>", `<link rel="preload" as="image" href="${preloads[0]}" fetchpriority="high">\n</head>`);
     return content;
   });
 

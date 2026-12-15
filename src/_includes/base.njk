@@ -26,8 +26,13 @@
 {% if schema %}<script type="application/ld+json">{{ schema | dump | safe }}</script>{% endif %}
 <!-- MailerLite Universal -->
 <script>
-(function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[]).push(arguments);},l=d.createElement(e),l.async=1,l.src=u,n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})(window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
-ml('account', '2736304');
+// MailerLite loads when a signup form comes near the screen, or on the first scroll/tap, so it doesn't slow the first view.
+(function(w,d){w.ml=w.ml||function(){(w.ml.q=w.ml.q||[]).push(arguments);};ml('account','2736304');
+var done=false;function load(){if(done)return;done=true;var l=d.createElement('script');l.async=1;l.src='https://assets.mailerlite.com/js/universal.js';d.head.appendChild(l);}
+['scroll','pointerdown','keydown','touchstart'].forEach(function(t){w.addEventListener(t,load,{once:true,passive:true});});
+d.addEventListener('DOMContentLoaded',function(){var f=d.querySelectorAll('.ml-embedded');if(!f.length||!('IntersectionObserver' in w))return;
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){load();io.disconnect();}});},{rootMargin:'800px'});f.forEach(function(x){io.observe(x);});});
+})(window,document);
 </script>
 <!-- End MailerLite Universal -->
 </head>
