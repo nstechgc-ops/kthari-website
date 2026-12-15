@@ -33,6 +33,45 @@
       <div class="orn" aria-hidden="true">&#9670;&#9671;&#9670;</div>
     </div>
   </section>
+  {% if videos.reel and videos.reel.clips.length %}{% set r = videos.reel %}
+  <section class="reel" aria-label="{{ r.heading }}">
+    <div class="wrap center">
+      {% if r.eyebrow %}<p class="eyebrow">{{ r.eyebrow }}</p>{% endif %}
+      <h2>{{ r.heading }}</h2>
+      {% if r.intro %}<p class="lead">{{ r.intro }}</p>{% endif %}
+      {% if r.soundtrack %}<button class="btn ghost reelsound" type="button" aria-pressed="false" data-src="{{ r.soundtrack }}"><span aria-hidden="true">&#9835;</span> <span class="lbl">Play soundtrack</span></button>{% endif %}
+    </div>
+    <div class="reelwrap">
+      <button class="reelnav prev" type="button" aria-label="Previous scene">&#8249;</button>
+      <div class="reeltrack" tabindex="0">
+        {% for c in r.clips %}
+        <figure class="reelcard">
+          <video muted loop playsinline preload="none" width="{{ c.width }}" height="{{ c.height }}"{% if c.poster %} poster="{{ c.poster }}"{% endif %} data-src="{{ c.video }}" aria-label="{{ c.title }}"></video>
+          <figcaption>{{ c.title }}</figcaption>
+        </figure>
+        {% endfor %}
+      </div>
+      <button class="reelnav next" type="button" aria-label="Next scene">&#8250;</button>
+    </div>
+  </section>
+  <script>
+  (function(){
+    var t=document.querySelector('.reeltrack'); if(!t) return;
+    var vids=[].slice.call(t.querySelectorAll('video'));
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;
+      if(e.isIntersecting){ if(!v.src) v.src=v.dataset.src; var p=v.play(); if(p&&p.catch)p.catch(function(){}); } else { v.pause(); }
+    });},{root:t,threshold:0.5});
+    vids.forEach(function(v){io.observe(v);});
+    function step(dir){var c=t.querySelector('.reelcard'); var w=c?c.getBoundingClientRect().width+16:400; t.scrollBy({left:dir*w,behavior:'smooth'});}
+    document.querySelector('.reelnav.prev').addEventListener('click',function(){step(-1)});
+    document.querySelector('.reelnav.next').addEventListener('click',function(){step(1)});
+    var b=document.querySelector('.reelsound'); if(b){ var a=new Audio(); a.loop=true; a.preload='none'; a.volume=.8;
+      b.addEventListener('click',function(){ if(!a.src) a.src=b.dataset.src;
+        if(a.paused){a.play(); b.setAttribute('aria-pressed','true'); b.querySelector('.lbl').textContent='Pause soundtrack';}
+        else {a.pause(); b.setAttribute('aria-pressed','false'); b.querySelector('.lbl').textContent='Play soundtrack';} }); }
+  })();
+  </script>
+  {% endif %}
   {% for v in videos.videos %}
   {% set yt = v.youtube | youtubeId %}
   <section class="center vblock">

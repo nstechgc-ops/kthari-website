@@ -415,3 +415,16 @@ img.pic.square{max-width:300px;aspect-ratio:1/1;object-fit:cover}
 .rjoin h3{color:var(--gold-br);font-size:1.35rem;margin-bottom:.5rem}
 .quizcta{margin-top:1.8rem}
 @media(max-width:640px){.hero{background-size:auto 115%!important;background-position:center 55%!important}}
+
+/* ---------- scene reel (horizontal scroll) ---------- */
+.reel{padding-bottom:clamp(24px,4vw,48px)}
+.reel .reelsound{margin-top:1rem}
+.reelwrap{position:relative;margin-top:1.6rem}
+.reeltrack{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px max(16px,calc((100vw - 1180px)/2)) 12px;scrollbar-width:thin;scrollbar-color:var(--gold) transparent;-webkit-overflow-scrolling:touch}
+.reelcard{flex:none;margin:0;scroll-snap-align:center;display:flex;flex-direction:column;align-items:center}
+.reelcard video{height:clamp(260px,52vh,480px);width:auto;max-width:86vw;object-fit:cover;border-radius:4px;background:#000;box-shadow:0 14px 40px rgba(0,0,0,.55),0 0 0 1px var(--line-2)}
+.reelcard figcaption{margin-top:.6rem;font-family:var(--f-disp);font-size:.95rem;color:var(--gold);letter-spacing:.04em;text-align:center;max-width:36ch}
+.reelnav{position:absolute;top:calc(50% - 30px);transform:translateY(-50%);z-index:2;width:46px;height:46px;border-radius:50%;border:1px solid var(--gold);background:rgba(14,11,7,.75);color:var(--gold);font-size:1.8rem;line-height:1;cursor:pointer}
+.reelnav.prev{left:12px}.reelnav.next{right:12px}
+.reelnav:hover{background:var(--gold);color:#120d07}
+@media(max-width:640px){.reelnav{display:none}}

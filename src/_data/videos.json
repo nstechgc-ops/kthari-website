@@ -51,5 +51,153 @@
   ],
   "ctaText": "Her story begins in Book I.",
   "seoTitle": "Videos & Trailers — The Seven Kingdoms of K'Thari",
-  "seoDescription": "Watch TWO LIONS, ONE THRONE, LITTLE LEOPARD, NIGHT SILK, PRINCE KOFÁNI, the SUN VEIL trailer and more videos from The Seven Kingdoms of K'Thari, the African epic fantasy saga by Njintieuh Sieni."
+  "seoDescription": "Watch TWO LIONS, ONE THRONE, LITTLE LEOPARD, NIGHT SILK, PRINCE KOFÁNI, the SUN VEIL trailer and more videos from The Seven Kingdoms of K'Thari, the African epic fantasy saga by Njintieuh Sieni.",
+  "reel": {
+    "eyebrow": "Scenes from Book I",
+    "heading": "Glimpses of K'Thari",
+    "intro": "Scroll through moments from the world of Blood of the Seven. Tap the soundtrack to listen while you explore.",
+    "soundtrack": "/files/reel/night-silk-soundtrack.mp3",
+    "clips": [
+      {
+        "title": "The Sleeping Heir and His Lion Guardian",
+        "video": "/files/reel/sleeping-heir-and-the-lion.mp4",
+        "poster": "/files/reel/sleeping-heir-and-the-lion.jpg",
+        "width": 1030,
+        "height": 1080
+      },
+      {
+        "title": "Twins and Cubs Beneath the Table",
+        "video": "/files/reel/twins-and-cubs-beneath-the-table.mp4",
+        "poster": "/files/reel/twins-and-cubs-beneath-the-table.jpg",
+        "width": 1176,
+        "height": 784
+      },
+      {
+        "title": "Brothers and Cubs in the Grass",
+        "video": "/files/reel/brothers-and-cubs-in-the-grass.mp4",
+        "poster": "/files/reel/brothers-and-cubs-in-the-grass.jpg",
+        "width": 1620,
+        "height": 1080
+      },
+      {
+        "title": "Two Brothers and Their Lions",
+        "video": "/files/reel/two-brothers-and-their-lions.mp4",
+        "poster": "/files/reel/two-brothers-and-their-lions.jpg",
+        "width": 1620,
+        "height": 1080
+      },
+      {
+        "title": "Two Brothers in Reflection",
+        "video": "/files/reel/two-brothers-in-reflection.mp4",
+        "poster": "/files/reel/two-brothers-in-reflection.jpg",
+        "width": 1620,
+        "height": 1080
+      },
+      {
+        "title": "The Lion Prince",
+        "video": "/files/reel/the-lion-prince.mp4",
+        "poster": "/files/reel/the-lion-prince.jpg",
+        "width": 720,
+        "height": 1080
+      },
+      {
+        "title": "Meditation Among the Lions",
+        "video": "/files/reel/meditation-among-the-lions.mp4",
+        "poster": "/files/reel/meditation-among-the-lions.jpg",
+        "width": 720,
+        "height": 1080
+      },
+      {
+        "title": "The King on the Balcony",
+        "video": "/files/reel/the-king-on-the-balcony.mp4",
+        "poster": "/files/reel/the-king-on-the-balcony.jpg",
+        "width": 1176,
+        "height": 784
+      },
+      {
+        "title": "Watching Over the City at Night",
+        "video": "/files/reel/watching-over-the-city.mp4",
+        "poster": "/files/reel/watching-over-the-city.jpg",
+        "width": 1620,
+        "height": 1080
+      },
+      {
+        "title": "The King Shares the Blood Bowl",
+        "video": "/files/reel/the-king-shares-the-blood-bowl.mp4",
+        "poster": "/files/reel/the-king-shares-the-blood-bowl.jpg",
+        "width": 1620,
+        "height": 1080
+      },
+      {
+        "title": "The King Drinks the Blood Rite",
+        "video": "/files/reel/the-king-drinks-the-blood-rite.mp4",
+        "poster": "/files/reel/the-king-drinks-the-blood-rite.jpg",
+        "width": 1620,
+        "height": 1080
+      },
+      {
+        "title": "The Gathering of Queens",
+        "video": "/files/reel/the-gathering-of-queens.mp4",
+        "poster": "/files/reel/the-gathering-of-queens.jpg",
+        "width": 1620,
+        "height": 1080
+      },
+      {
+        "title": "Queen of the Elephant Kingdom",
+        "video": "/files/reel/queen-of-the-elephant-kingdom.mp4",
+        "poster": "/files/reel/queen-of-the-elephant-kingdom.jpg",
+        "width": 1080,
+        "height": 1080
+      },
+      {
+        "title": "Warrior of the Elephant Kingdom",
+        "video": "/files/reel/warrior-of-the-elephant-kingdom.mp4",
+        "poster": "/files/reel/warrior-of-the-elephant-kingdom.jpg",
+        "width": 1620,
+        "height": 1080
+      },
+      {
+        "title": "The Rider and the Merchants",
+        "video": "/files/reel/the-rider-and-the-merchants.mp4",
+        "poster": "/files/reel/the-rider-and-the-merchants.jpg",
+        "width": 1620,
+        "height": 1080
+      },
+      {
+        "title": "The Elders Around the Fire",
+        "video": "/files/reel/the-elders-around-the-fire.mp4",
+        "poster": "/files/reel/the-elders-around-the-fire.jpg",
+        "width": 1620,
+        "height": 1080
+      },
+      {
+        "title": "The Bone Sorcerer",
+        "video": "/files/reel/the-bone-sorcerer.mp4",
+        "poster": "/files/reel/the-bone-sorcerer.jpg",
+        "width": 774,
+        "height": 1080
+      },
+      {
+        "title": "The Possessed Buffalo",
+        "video": "/files/reel/the-possessed-buffalo.mp4",
+        "poster": "/files/reel/the-possessed-buffalo.jpg",
+        "width": 774,
+        "height": 1080
+      },
+      {
+        "title": "The Hyena Pack Charges",
+        "video": "/files/reel/the-hyena-pack-charges.mp4",
+        "poster": "/files/reel/the-hyena-pack-charges.jpg",
+        "width": 1620,
+        "height": 1080
+      },
+      {
+        "title": "The Hyena War Charge",
+        "video": "/files/reel/the-hyena-war-charge.mp4",
+        "poster": "/files/reel/the-hyena-war-charge.jpg",
+        "width": 1178,
+        "height": 662
+      }
+    ]
+  }
 }

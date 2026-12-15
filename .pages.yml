@@ -152,6 +152,22 @@ content:
       - { name: seoTitle, label: "Google title (SEO)", type: string }
       - { name: seoDescription, label: "Google description (SEO)", type: text }
 
+      - name: reel
+        label: "Scene reel (scrolling row of clips)"
+        type: object
+        fields:
+          - { name: eyebrow, label: "Small line above the title", type: string }
+          - { name: heading, label: "Heading", type: string }
+          - { name: intro, label: "Intro text", type: text }
+          - { name: soundtrack, label: "Background soundtrack (.mp3 link)", type: string }
+          - name: clips
+            label: "Clips"
+            type: object
+            list: true
+            fields:
+              - { name: title, label: "Title", type: string }
+              - { name: video, label: "Video file link (.mp4)", type: string }
+              - { name: poster, label: "Cover picture", type: image }
   - name: characters
     label: Characters
     type: file
