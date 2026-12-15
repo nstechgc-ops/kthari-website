@@ -66,13 +66,6 @@
         "height": 1080
       },
       {
-        "title": "Twins and Cubs Beneath the Table",
-        "video": "/files/reel/twins-and-cubs-beneath-the-table.mp4",
-        "poster": "/files/reel/twins-and-cubs-beneath-the-table.jpg",
-        "width": 1176,
-        "height": 784
-      },
-      {
         "title": "Brothers and Cubs in the Grass",
         "video": "/files/reel/brothers-and-cubs-in-the-grass.mp4",
         "poster": "/files/reel/brothers-and-cubs-in-the-grass.jpg",
@@ -99,20 +92,6 @@
         "poster": "/files/reel/the-lion-prince.jpg",
         "width": 720,
         "height": 1080
-      },
-      {
-        "title": "Meditation Among the Lions",
-        "video": "/files/reel/meditation-among-the-lions.mp4",
-        "poster": "/files/reel/meditation-among-the-lions.jpg",
-        "width": 720,
-        "height": 1080
-      },
-      {
-        "title": "The King on the Balcony",
-        "video": "/files/reel/the-king-on-the-balcony.mp4",
-        "poster": "/files/reel/the-king-on-the-balcony.jpg",
-        "width": 1176,
-        "height": 784
       },
       {
         "title": "Watching Over the City at Night",
@@ -190,13 +169,6 @@
         "poster": "/files/reel/the-hyena-pack-charges.jpg",
         "width": 1620,
         "height": 1080
-      },
-      {
-        "title": "The Hyena War Charge",
-        "video": "/files/reel/the-hyena-war-charge.mp4",
-        "poster": "/files/reel/the-hyena-war-charge.jpg",
-        "width": 1178,
-        "height": 662
       }
     ]
   }
