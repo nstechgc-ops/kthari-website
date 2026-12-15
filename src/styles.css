@@ -414,7 +414,7 @@ img.pic.square{max-width:300px;aspect-ratio:1/1;object-fit:cover}
 .rjoin{margin-top:2rem;padding:clamp(18px,4vw,28px);border:1px solid var(--line);border-radius:10px;background:var(--ink)}
 .rjoin h3{color:var(--gold-br);font-size:1.35rem;margin-bottom:.5rem}
 .quizcta{margin-top:1.8rem}
-@media(max-width:640px){.hero{background-size:auto 115%!important;background-position:center 55%!important}}
+@media(max-width:640px){.hero{background-size:100% auto!important;background-position:center top!important;background-repeat:no-repeat!important;background-color:#050403}.hero .wrap{padding-top:calc(56vw - 8px)}}
 
 /* ---------- scene reel (horizontal scroll) ---------- */
 .reel{padding-bottom:clamp(24px,4vw,48px)}
