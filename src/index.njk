@@ -31,7 +31,7 @@
 }
 ---
 {% from "macros.njk" import pic, kingdomGrid %}
-<header class="hero"{% if home.heroBackground %} style="background-image:linear-gradient(rgba(14,11,7,.72),rgba(14,11,7,.92)),url('{{ home.heroBackground | u }}');background-size:cover;background-position:center"{% endif %}>
+<header class="hero"{% if home.heroBackground %} style="background-image:radial-gradient(ellipse at center,rgba(14,11,7,.25) 0%,rgba(14,11,7,.55) 60%,rgba(14,11,7,.85) 100%),linear-gradient(rgba(14,11,7,.15),rgba(14,11,7,.7)),url('{{ home.heroBackground | u }}');background-size:cover;background-position:center"{% endif %}>
   <div class="wrap{% if home.heroCover %} herogrid{% endif %}">
     {% if home.heroCover %}<img class="herocover" src="{{ home.heroCover | u }}" alt="Blood of the Seven — book cover" sizes="(min-width: 900px) 300px, 240px" fetchpriority="high">{% endif %}
     <div class="herotext">
