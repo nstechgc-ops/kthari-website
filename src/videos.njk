@@ -6,7 +6,21 @@
   eleventyComputed: {
     seoTitle: (d) => d.videos.seoTitle,
     seoDescription: (d) => d.videos.seoDescription,
-    shareImage: (d) => (d.videos.videos[0] && d.videos.videos[0].poster) || d.site.shareImage
+    shareImage: (d) => (d.videos.videos[0] && d.videos.videos[0].poster) || d.site.shareImage,
+    schema: (d) => {
+      const abs = (p) => (!p ? undefined : /^https?:/.test(p) ? p : d.site.url.replace(/\/$/, "") + encodeURI(p));
+      const list = d.videos.videos.filter((v) => v.video || v.youtube).map((v) => ({
+        "@type": "VideoObject",
+        name: v.title,
+        description: v.description || d.videos.seoDescription,
+        thumbnailUrl: abs(v.poster || d.site.shareImage),
+        uploadDate: v.uploadDate || "2026-12-06",
+        contentUrl: v.video ? abs(v.video) : undefined,
+        embedUrl: v.youtube || undefined,
+        publisher: { "@type": "Person", name: d.site.author }
+      }));
+      return { "@context": "https://schema.org", "@graph": list };
+    }
   }
 }
 ---

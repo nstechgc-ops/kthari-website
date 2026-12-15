@@ -1,5 +1,6 @@
 ---js
 {
+  signupInline: true,
   layout: "base.njk",
   permalink: "/index.html",
   nav: "home",
@@ -31,14 +32,18 @@
 ---
 {% from "macros.njk" import pic, kingdomGrid %}
 <header class="hero"{% if home.heroBackground %} style="background-image:linear-gradient(rgba(14,11,7,.72),rgba(14,11,7,.92)),url('{{ home.heroBackground | u }}');background-size:cover;background-position:center"{% endif %}>
-  <div class="wrap">
+  <div class="wrap{% if home.heroCover %} herogrid{% endif %}">
+    {% if home.heroCover %}<img class="herocover" src="{{ home.heroCover | u }}" alt="Blood of the Seven — book cover" sizes="(min-width: 900px) 300px, 240px" fetchpriority="high">{% endif %}
+    <div class="herotext">
     <p class="eyebrow">{{ home.heroEyebrow }}</p>
     <h1>{{ home.heroTitle }}</h1>
     <p class="tag">{{ home.heroTagline }}</p>
     <div class="orn" aria-hidden="true">&#9670;&#9671;&#9670;</div>
     <div class="btnrow">
-      <a class="btn" href="{{ site.buyUrl }}" target="_blank" rel="noopener">{{ home.heroButton }}</a>
-      <a class="btn ghost" href="/book">Enter the World</a>
+      <a class="btn" href="#shop">{{ home.heroButton }}</a>
+      <a class="btn ghost" href="{{ site.buyUrl }}" target="_blank" rel="noopener">{{ home.heroButton2 or "Amazon, Apple Books & more" }}</a>
+    </div>
+    <p class="herosample"><a href="/book">Enter the World ›</a></p>
     </div>
   </div>
 </header>
@@ -66,6 +71,8 @@
     </div>
   </section>
   {% endif %}
+
+{% include "signup.njk" %}
 
 
   <section class="center">

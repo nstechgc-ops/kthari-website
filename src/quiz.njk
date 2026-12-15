@@ -34,7 +34,7 @@ shareImage: /images/og-share.jpg
 
       <div id="qres" class="qcard qresult" hidden>
         <p class="eyebrow">The kingdoms have spoken</p>
-        <img id="rimg" class="remblem" src="" alt="">
+        <img id="rimg" class="remblem" alt="" hidden>
         <h2 id="rbeast"></h2>
         <p class="rname" id="rname"></p>
         <p class="rtraits" id="rtraits"></p>
@@ -96,7 +96,7 @@ shareImage: /images/og-share.jpg
   }
   function result(k){
     var r=R[k]; show("qres");
-    $("rimg").src="/images/quiz/emblem-"+k+".jpg"; $("rimg").alt=r.beast+" emblem";
+    $("rimg").src="/images/quiz/emblem-"+k+".jpg"; $("rimg").alt=r.beast+" emblem"; $("rimg").hidden=false;
     $("rbeast").textContent=r.beast; $("rname").textContent="“"+r.name+"” · "+r.native; $("rtraits").textContent=r.traits;
     $("rmotto").textContent=r.motto; $("ryou").textContent=r.you; $("rjoinname").textContent=r.beast;
     var url=BASE+"/quiz/"+k, text=SHARE.replace("{beast}",r.beast);

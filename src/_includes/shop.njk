@@ -9,7 +9,7 @@
       {% for pr in sh.products %}
       <article class="pcard">
         <a class="pimg" href="{{ pr.url }}" target="_blank" rel="noopener">
-          {% if pr.image %}<img src="{{ pr.image | u }}" alt="{{ pr.name }}" loading="lazy">
+          {% if pr.image %}<img src="{{ pr.image | u }}" alt="{{ pr.name }}" sizes="(max-width: 700px) 90vw, 420px" loading="lazy">
           {% else %}<div class="ph"><span class="plabel">{{ pr.name }}</span></div>{% endif %}
         </a>
         <div class="pbody">

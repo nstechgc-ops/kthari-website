@@ -14,7 +14,9 @@ content:
       - { name: heroEyebrow, label: "Small line above the title", type: string }
       - { name: heroTitle, label: "Main title", type: string }
       - { name: heroTagline, label: "Tagline", type: text }
-      - { name: heroButton, label: "Main button text", type: string }
+      - { name: heroCover, label: "Book cover shown at the top (optional)", type: image }
+      - { name: heroButton, label: "Main button text (goes to Buy Direct)", type: string }
+      - { name: heroButton2, label: "Second button text (goes to retailers)", type: string }
       - { name: trailerUrl, label: "Trailer — YouTube link (leave empty to hide)", type: string }
       - { name: trailerHeading, label: "Trailer heading", type: string }
       - { name: bannersImage, label: "Banners — picture", type: image }
@@ -145,6 +147,7 @@ content:
           - { name: youtube, label: "YouTube link (optional — used instead of the video file)", type: string }
           - { name: video, label: "Video file link (.mp4)", type: string }
           - { name: poster, label: "Cover picture", type: image }
+          - { name: uploadDate, label: "Date added (YYYY-MM-DD)", type: string }
           - { name: description, label: "Description", type: text }
       - { name: ctaText, label: "Closing line", type: text }
       - { name: seoTitle, label: "Google title (SEO)", type: string }
