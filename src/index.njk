@@ -31,19 +31,16 @@
 }
 ---
 {% from "macros.njk" import pic, kingdomGrid %}
-<header class="hero"{% if home.heroBackground %} style="background-image:radial-gradient(ellipse at center,rgba(14,11,7,.25) 0%,rgba(14,11,7,.55) 60%,rgba(14,11,7,.85) 100%),linear-gradient(rgba(14,11,7,.15),rgba(14,11,7,.7)),url('{{ home.heroBackground | u }}');background-size:cover;background-position:center"{% endif %}>
-  <div class="wrap{% if home.heroCover %} herogrid{% endif %}">
-    {% if home.heroCover %}<img class="herocover" src="{{ home.heroCover | u }}" alt="Blood of the Seven — book cover" sizes="(min-width: 900px) 300px, 240px" fetchpriority="high">{% endif %}
-    <div class="herotext">
+<header class="hero"{% if home.heroBackground %} style="background-image:linear-gradient(rgba(14,11,7,.72),rgba(14,11,7,.92)),url('{{ home.heroBackground | u }}');background-size:cover;background-position:center"{% endif %}>
+  <div class="wrap">
+    {% if home.heroLogo %}<img class="herologo" src="{{ home.heroLogo | u }}" alt="The Seven Kingdoms of K'Thari emblem" width="120" height="111" fetchpriority="high">{% endif %}
     <p class="eyebrow">{{ home.heroEyebrow }}</p>
     <h1>{{ home.heroTitle }}</h1>
     <p class="tag">{{ home.heroTagline }}</p>
     <div class="orn" aria-hidden="true">&#9670;&#9671;&#9670;</div>
     <div class="btnrow">
-      <a class="btn" href="#shop">{{ home.heroButton }}</a>
-      <a class="btn ghost" href="{{ site.buyUrl }}" target="_blank" rel="noopener">{{ home.heroButton2 or "Amazon, Apple Books & more" }}</a>
-    </div>
-    <p class="herosample"><a href="/book">Enter the World ›</a></p>
+      <a class="btn" href="{{ site.buyUrl }}" target="_blank" rel="noopener">{{ home.heroButton }}</a>
+      <a class="btn ghost" href="/book">Enter the World</a>
     </div>
   </div>
 </header>

@@ -107,19 +107,7 @@ section{padding-block:clamp(48px,8vw,96px)}
 .hero .tag{font-size:clamp(1.1rem,2.4vw,1.5rem);color:var(--muted);
   font-style:italic;max-width:34ch;margin:.6em auto 0}
 .hero .btnrow{margin-top:2rem}
-.hero .wrap{min-height:min(88vh,820px);justify-content:center}
-.hero .btnrow{justify-content:center}
-.hero h1,.hero .tag,.hero .eyebrow{text-shadow:0 2px 18px rgba(0,0,0,.85),0 1px 3px rgba(0,0,0,.9)}
-.hero .tag{color:#efe3c8}
-.hero .herotext{display:flex;flex-direction:column;align-items:center;gap:8px}
-.herocover{width:min(170px,42vw);height:auto;border-radius:3px;box-shadow:0 20px 50px rgba(0,0,0,.6),0 0 0 1px var(--line-2)}
-.herosample{margin-top:1rem;font-size:.95rem}
-@media(min-width:900px){
-  .hero .wrap.herogrid{flex-direction:row;justify-content:center;gap:clamp(40px,6vw,90px);text-align:left}
-  .herogrid .herotext{align-items:flex-start}
-  .herogrid .herocover{width:300px;flex:none}
-  .herogrid h1,.herogrid .tag{margin-left:0}
-}
+.herologo{width:clamp(84px,10vw,120px);height:auto;margin-bottom:.4rem;filter:drop-shadow(0 6px 24px rgba(201,162,39,.35))}
 
 /* ---------- kingdoms grid ---------- */
 .kgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));
