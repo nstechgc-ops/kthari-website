@@ -428,3 +428,8 @@ img.pic.square{max-width:300px;aspect-ratio:1/1;object-fit:cover}
 .reelnav.prev{left:12px}.reelnav.next{right:12px}
 .reelnav:hover{background:var(--gold);color:#120d07}
 @media(max-width:640px){.reelnav{display:none}}
+@media(max-width:640px){
+  .hero .btnrow{justify-content:center;flex-direction:column;align-items:center;gap:12px}
+  .hero .btnrow .btn{width:min(320px,86vw);text-align:center;justify-content:center}
+  .hero .eyebrow{letter-spacing:.16em;font-size:.72rem;line-height:1.7}
+}
