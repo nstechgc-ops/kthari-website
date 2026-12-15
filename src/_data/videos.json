@@ -56,7 +56,7 @@
     "eyebrow": "Scenes from Book I",
     "heading": "Glimpses of K'Thari",
     "intro": "Scroll through moments from the world of Blood of the Seven. Tap the soundtrack to listen while you explore.",
-    "soundtrack": "/files/reel/night-silk-soundtrack.mp3",
+    "soundtrack": "/files/reel/kthari-african-soundtrack.mp3",
     "clips": [
       {
         "title": "The Sleeping Heir and His Lion Guardian",
@@ -111,13 +111,6 @@
         "title": "The King Drinks the Blood Rite",
         "video": "/files/reel/the-king-drinks-the-blood-rite.mp4",
         "poster": "/files/reel/the-king-drinks-the-blood-rite.jpg",
-        "width": 1620,
-        "height": 1080
-      },
-      {
-        "title": "The Gathering of Queens",
-        "video": "/files/reel/the-gathering-of-queens.mp4",
-        "poster": "/files/reel/the-gathering-of-queens.jpg",
         "width": 1620,
         "height": 1080
       },
